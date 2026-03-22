@@ -1,0 +1,44 @@
+.navbar ul {
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+    gap: 40px;
+    background-color: #46e6c9;
+    padding: 15px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    font-weight: bolder;
+    font-size: 20px;
+}
+h1, h2, p {
+    text-align: center;
+}
+
+ul li {
+    text-align: center;
+    list-style-type: none;
+}
+
+footer {
+    text-align: center;
+    background-color: #3BC1A8;
+    color: white;
+    padding-bottom: 15px;
+}
+
+@media (max-width:600px) {
+    nav ul {
+        flex-direction: column;
+    }
+
+    nav a { 
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 1.5em;
+    }
+}

@@ -1,0 +1,47 @@
+.navbar ul {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 40px;
+    list-style: none;
+    background: black;
+    padding: 15px;
+}
+
+.navbar ul a {
+    text-decoration: none;
+    color: white;
+    font-weight: bolder;
+    font-size: 20px;
+} 
+.myClass {
+    font-family: Arial, sans-serif;
+    background: #e4f5f7;
+    text-align: center;
+}
+
+h2 {
+    background-color: #1199d4;
+    color: white;
+}
+
+#group {
+    display: inline-block;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 40px;
+    background-color: #a4e4d7;
+}
+
+button{
+    background-color: rgb(148, 83, 83);
+    color: skyblue;
+}
+
+button:hover {
+    background-color: rgb(79, 101, 101);
+}
+
+footer {
+    text-align: center;
+    background-color: rgb(250, 218, 122);
+}
